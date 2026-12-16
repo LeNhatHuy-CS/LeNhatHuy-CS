@@ -78,6 +78,9 @@
   <img src="https://img.shields.io/badge/Anaconda-262626?style=flat-square" alt="Anaconda" />
 </p>
 
+<p align="center">
+  <img src="https://ghchart.rshah.org/d62976/LeNhatHuy-CS" width="100%" alt="GitHub contributions of LeNhatHuy-CS in the last year" />
+</p>
 ---
 ## Contact
 
