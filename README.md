@@ -79,18 +79,6 @@
 </p>
 
 ---
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeNhatHuy-CS&layout=compact&hide_border=true&bg_color=0d1020&title_color=feda75&text_color=c9cfe8" height="180" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/d62976/LeNhatHuy-CS" width="100%" alt="GitHub contributions of LeNhatHuy-CS in the last year" />
-</p>
----
-
 ## Contact
 
 <p align="center">
