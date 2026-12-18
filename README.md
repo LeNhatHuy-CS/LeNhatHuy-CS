@@ -15,7 +15,7 @@ Final-year Computer Science student at **Ton Duc Thang University** in Ho Chi Mi
 ## GitHub Stats & Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LeNhatHuy-CS&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=1D4ED8&icon_color=1D4ED8&text_color=1F2328&bg_color=FFFFFF" alt="LeNhatHuy-CS GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LeNhatHuy-CS&show_icons=true&hide_border=true&title_color=1D4ED8&icon_color=1D4ED8&text_color=1F2328&bg_color=FFFFFF" alt="LeNhatHuy-CS GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeNhatHuy-CS&layout=compact&hide_border=true&title_color=1D4ED8&text_color=1F2328&bg_color=FFFFFF" alt="LeNhatHuy-CS top languages" />
 </p>
 
